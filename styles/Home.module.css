@@ -1,0 +1,42 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    margin-bottom: 4rem;
+}
+
+.heroContent h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.profileImage {
+    border-radius: 50%;
+}
+
+.skills {
+    text-align: center;
+}
+
+.skills h2 {
+    margin-bottom: 2rem;
+}
+
+.skillsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+}
+
+.skill {
+    background-color: #f0f0f0;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: bold;
+}
